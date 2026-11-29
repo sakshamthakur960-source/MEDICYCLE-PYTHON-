@@ -1496,7 +1496,7 @@ WORKSPACE_COOKIE_DAYS = 365
 
 CUSTOMER_PAGES = [
     "Dashboard", "My Medicines", "Medicine Apps", "Returns",
-    "Wallet & rewards", "Shop", "Profile & addresses", "Certificates", "Notifications",
+    "Wallet & rewards", "Shop", "Profile & addresses", "Notifications",
 ]
 WORKSPACE_PAGES = {
     "Customer": CUSTOMER_PAGES,
@@ -1690,8 +1690,6 @@ def main():
             customer_shop()
         elif page == "Profile & addresses":
             customer_profile()
-        elif page == "Certificates":
-            records_table(api("GET", "/api/certificates") or [], "Disposal certificates")
         elif page == "Notifications":
             customer_notifications()
     elif active_workspace == "Driver":
